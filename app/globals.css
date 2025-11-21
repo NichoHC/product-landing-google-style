@@ -24,3 +24,45 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Customize fonts/scrollbar and small helpers */
+:root{
+  --bg-card: #ffffff;
+  --muted: #6b7280;
+}
+
+/* dark mode */
+.dark {
+  --bg-card: #0b1220;
+  --muted: #9ca3af;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* subtle glass card */
+.card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.7));
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+}
+
+.dark .card {
+  background: linear-gradient(180deg, rgba(10,14,20,0.6), rgba(10,14,20,0.55));
+  box-shadow: 0 6px 24px rgba(2,6,23,0.6);
+}
+
+/* Scrollbar tiny */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: rgba(100,116,139,0.4); border-radius: 9999px; }
